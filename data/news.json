@@ -1,72 +1,79 @@
 {
-  "updated_at": "2026-12-25T11:07:42.017403+09:00",
+  "updated_at": "2026-12-25T18:51:01.900253+09:00",
   "interval_hours": 1.0,
   "categories": [
     {
       "keyword": "축구",
       "items": [
         {
-          "title": "서울 아파트값 0.11% 하락…하락 자치구 12곳으로 확대",
-          "description": "서울 한복판 축구장 8개 크기 부지 생겨, 신규 주택 공급지로 주목 - 핵심 요약: 2차 공공기관 지방 이전으로 농협중앙회·수협중앙회·코트라 등 서울 소재 9개 기관 사옥 부지가 약 5만 8600㎡ 규모로 주택 공급지...",
-          "link": "https://www.sedaily.com/article/20131043?ref=naver",
-          "naver_link": "https://n.news.naver.com/mnews/article/011/0004696552?sid=102",
-          "pub_date": "Fri, 25 Dec 2026 11:01:00 +0900"
+          "title": "이동국 아내, 딸 이재시 '배우 데뷔설' 부인 \"1년전 찍은 사진..데뷔 프...",
+          "description": "축구선수 이동국의 딸 이재시의 프로필이 깜짝 공개된 가운데, '배우 데뷔설'을 일축했다. 25일 이동국의 아내 이수진 씨는 자신의 소셜 계정에 \"1년 전에 찍은 사진들 스튜디오에서 이번에 올리신거 같은데 데뷔...",
+          "link": "http://www.osen.co.kr/article/G1112927886",
+          "naver_link": "https://m.entertain.naver.com/article/109/0005657842",
+          "pub_date": "Fri, 25 Dec 2026 18:33:00 +0900"
         },
         {
-          "title": "[스타 人터뷰] 골프부터 중장비 자격증까지… 서경석의 도전 DNA ②",
-          "description": "▶ 서경석) 축구와 골프를 좋아한다. 골프 실력을 다시 체계적으로 다듬어 김국진 씨를 이기는 게 목표다. 또 군 복무 당시 공병 부대에서 운전병들을 보며 멋있다고 생각했던 기억이 있어 지게차나 중장비 관련 자격증에도...",
-          "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548329",
-          "naver_link": "https://m.entertain.naver.com/article/427/0000045009",
-          "pub_date": "Fri, 25 Dec 2026 10:56:00 +0900"
+          "title": "\"손흥민 동상 세워 달라\" 히샬리송, 작별 인사 전했다…토트넘 떠나 트...",
+          "description": "그러면서 \"경기가 열리던 밤과 오랜 시간 끝에 기쁨을 안겨 준 스페인 빌바오에서 그 우승(2024/25 유럽축구연맹 유로파리그)을 결코 잊지 못할 것이다. 보안 요원의 만류를 무릅쓰고 관중석에 올라가 여러분과 함께...",
+          "link": "https://www.goal.com/kr/뉴스/a/bltce65f0c0b93285a3",
+          "naver_link": "https://m.sports.naver.com/wfootball/article/216/0000144596",
+          "pub_date": "Fri, 25 Dec 2026 18:30:00 +0900"
         },
         {
-          "title": "오현규 시즌 9호골…베식타시, 튀르키예컵 16강 진출",
-          "description": "튀르키예 프로축구 오현규(베식타시)가 시즌 9호 골을 터뜨리며 팀의 튀르키예컵 16강 진출에 힘을 보탰다. 오현규는 25일(한국시각) 튀르키예 이스탄불 튀프라쉬 경기장에서 열린 에스키셰히르스포르(3부)와 2026...",
-          "link": "https://www.hani.co.kr/arti/sports/soccer/1293659.html",
-          "naver_link": "https://m.sports.naver.com/wfootball/article/028/0002838530",
-          "pub_date": "Fri, 25 Dec 2026 10:54:00 +0900"
+          "title": "'트레블 경험' 플릭의 절실함, \"라리가 3연패? 하나만 선택할 수 있다면...",
+          "description": "지난 시즌 우승 퍼레이드 현장에서 \"여기 있는 모든 사람들은 유럽축구연맹(UEFA) 챔피언스리그(UCL) 우승이라는 꿈을 가지고 있고, 우리는 다시 한번 도전할 것이다. 바르셀로나와 2028년 6월까지 새로운 계약을 체결하기로...",
+          "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102798",
+          "naver_link": "https://m.sports.naver.com/wfootball/article/411/0000091882",
+          "pub_date": "Fri, 25 Dec 2026 18:26:00 +0900"
         },
         {
-          "title": "히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르 이적 완료… 내달 1...",
-          "description": "사진=AP/뉴시스 ‘드디어 구한 보금자리’ 브라질 축구대표팀 출신 히샤를리송이 내년 1월 1일 트라브존스포르(튀르키예)에 합류한다. 잉글랜드 프로축구 프리미어리그(EPL) 토트넘 홋스퍼는 25일 홈페이지를...",
-          "link": "https://www.sportsworldi.com/newsView/20261225502852",
-          "naver_link": "https://m.sports.naver.com/wfootball/article/396/0000764714",
-          "pub_date": "Fri, 25 Dec 2026 10:54:00 +0900"
+          "title": "韓 축구 진짜 '430억' 스트라이커 배출할지도…'12월에만 5골' 오현규에...",
+          "description": "오현규(25, 베식타시)의 발끝이 뜨겁게 달아올랐다. 출발이 교체 명단이든 선발 명단이든 골문 앞에서는 달라지는 게 없다. 12월에만 5골을 몰아치자 튀르키예 현지도 잇달아 찬사를 보내고 있다. 베식타시 소식을 다루는...",
+          "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026816",
+          "naver_link": "https://m.sports.naver.com/wfootball/article/477/0000645274",
+          "pub_date": "Fri, 25 Dec 2026 18:23:00 +0900"
         },
         {
-          "title": "“좋은 선수로 인정받겠다”… 포항, 2005년생 ‘성골 유스’ 황서웅과...",
-          "description": "사진=포항스틸러스 제공 “보답하고 싶은 마음이 큽니다.” 프로축구 K리그1 포항이 유스 출신 황서웅과... 고등학교 졸업 직후 프로에 입단한 그는 첫해 K리그 데뷔전을 치렀고, 2025~2026 아시아축구연맹(AFC)...",
-          "link": "https://www.sportsworldi.com/newsView/20261225502843",
-          "naver_link": "https://m.sports.naver.com/kfootball/article/396/0000764713",
-          "pub_date": "Fri, 25 Dec 2026 10:52:00 +0900"
+          "title": "이강인, 해킹·AI 의심까지…동료들마저 당황하게 한 눈밭 질주 [★해시...",
+          "description": "축구선수 이강인이 평소 볼 수 없었던 뜻밖의 모습으로 팬들을 당황하게 했다. 지난 23일 이강인은 자신의 SNS를 통해 그룹 빅뱅의 '하루하루'를 배경음악으로 한 짧은 영상을 게재했다. 공개된 영상 속 이강인은 온통...",
+          "link": "https://www.xportsnews.com/article/2232257",
+          "naver_link": "https://m.entertain.naver.com/article/311/0002093141",
+          "pub_date": "Fri, 25 Dec 2026 18:13:00 +0900"
         },
         {
-          "title": "'역대급' 갈락티코 나오나? '레알 마드리드 와!' 음바페가 올리세 설득...",
-          "description": "심지어 프랑스 축구 국가대표 동료들이 올리세에게 레알 마드리드 합류를 설득하고 있다. '트리뷰나'는... 올리세는 프랑스 축구 국가대표 윙어다. 2018-19시즌 레딩에서 프로 커리어를 시작해 2020-21시즌 46경기 7골...",
-          "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701444",
-          "naver_link": "https://m.sports.naver.com/wfootball/article/413/0000228697",
-          "pub_date": "Fri, 25 Dec 2026 10:47:00 +0900"
+          "title": "일본 축구 높은 콧대, 한국 국가대표에 완전히 꺾였다! '분데스 2위 센터...",
+          "description": "한국 국가대표 '철기둥' 김민재가 분데스리가에서 한국 축구의 위엄을 살렸다. 독일 '키커'는 경기마다 선수들에게 1점부터 6점까지의 평점을 부여한다. 독일 매체에서는 숫자가 낮을수록 좋은 평점이다. 전반기...",
+          "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102794",
+          "naver_link": "https://m.sports.naver.com/wfootball/article/411/0000091881",
+          "pub_date": "Fri, 25 Dec 2026 18:10:00 +0900"
         },
         {
-          "title": "'당신 혹시 산타입니까?' 오현규, 12월에만 5골 폭발! 크리스마스 축포...",
-          "description": "오현규는 이번 시즌 정규리그에서 5골, 유럽축구연맹(UEFA) 유로파리그 예선과 본선에서 각각 1골과 2골을... 지난 2022 국제축구연맹(FIFA) 카타르 월드컵 당시 등번호조차 받지 못한 예비 선수 신분으로 선배들과...",
-          "link": "http://www.osen.co.kr/article/G1112927601",
-          "naver_link": "https://m.sports.naver.com/wfootball/article/109/0005657567",
-          "pub_date": "Fri, 25 Dec 2026 10:44:00 +0900"
+          "title": "농구, 배구 제치고 2주 연속 스포츠 종목 관심도 1위",
+          "description": "축구(16.8점)와 야구(11.6점)가 비시즌 기간에 접어들면서 1, 2위를 양분하는 모양새다. 농구는 최근 KBL과 WKBL 모두 치열한 순위 경쟁을 펼치고 있어 관심이 뜨겁다. KBL은 10개 팀 중 1~9위가 5경기, WKBL은 6개 팀 중...",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898429",
+          "naver_link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898429",
+          "pub_date": "Fri, 25 Dec 2026 18:08:00 +0900"
         },
         {
-          "title": "남아공서 축구 대회 중 낙뢰 사고…6명 사망·11명 부상",
-          "description": "남아프리카공화국에서 축구 대회 중 낙뢰가 떨어져 안타까운 인명 피해가 발생했다. AP통신은 24일(한국 시간)... 현지 언론에 따르면 비극적인 사고 직후 세크고세세 지역에서 열리던 축구 대회도 전면 취소된 것으로...",
-          "link": "https://www.newsis.com/view/NISX20261225_0003923927",
-          "naver_link": "https://m.sports.naver.com/wfootball/article/003/0014406518",
-          "pub_date": "Fri, 25 Dec 2026 10:42:00 +0900"
+          "title": "한국 축구 대충격! EPL 역사 뿌리뽑힌다…韓 프리미어리거 전멸 위기, '...",
+          "description": "지난 2005년 한국 축구의 레전드 박지성이 세계적인 명문 맨체스터 유나이티드에 입단하면서 시작된 한국... 2004년생 김지수는 지난 2023년 당시 만 18세의 나이로 성남FC를 떠나 브렌트퍼드에 입단하며 한국 축구 역사상...",
+          "link": "https://www.xportsnews.com/article/2232255",
+          "naver_link": "https://m.sports.naver.com/wfootball/article/311/0002093140",
+          "pub_date": "Fri, 25 Dec 2026 18:07:00 +0900"
         },
         {
-          "title": "K리그1 포항, 유스 출신 미드필더 황서웅과 재계약",
-          "description": "프로축구 K리그1 포항 스틸러스가 미드필더 황서웅(21)과 재계약을 체결했다고 25일 밝혔다. 황서웅은 포항... 아시아축구연맹(AFC) 챔피언스리그2 카야와의 홈경기에서 교체 출전해 프로 데뷔골을 터뜨리며 팀 승리에...",
-          "link": "https://www.news1.kr/sports/soccer/6398691",
-          "naver_link": "https://m.sports.naver.com/kfootball/article/421/0009364918",
-          "pub_date": "Fri, 25 Dec 2026 10:40:00 +0900"
+          "title": "서태지부터 BTS·김연경까지…특별기획 ‘팬덤’이 조명한 팬심의 힘",
+          "description": "스페인 바르셀로나에 거주하는 77세 축구 팬 콘레드는 K팝을 좋아하는 손녀들을 통해 한국 음식과 언어, 댄스 챌린지 등 새로운 문화를 접했다. 팬들이 자발적으로 굿즈를 나누는 프리비 문화를 경험하고 가족들과 함께...",
+          "link": "https://www.sportsworldi.com/newsView/20261225505211",
+          "naver_link": "https://m.entertain.naver.com/article/396/0000764743",
+          "pub_date": "Fri, 25 Dec 2026 18:01:00 +0900"
+        },
+        {
+          "title": "돈 없는 맨유, 한 명 영입하고 한 명 내보내는 전략? 도르구 AS로마에 내...",
+          "description": "도르구는 폭발적인 스피드와 더불어 탄탄한 신체 조건으로 경합 상황에서 밀리지 않는 피지컬을 보유하고 있지만, 부족한 축구 지능과 투박한 기술로 아쉬움을 남겼다. 상술된 단점으로 애초에 루크 쇼의 후계자로...",
+          "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701458",
+          "naver_link": "https://m.sports.naver.com/wfootball/article/413/0000228711",
+          "pub_date": "Fri, 25 Dec 2026 18:00:00 +0900"
         }
       ]
     }
