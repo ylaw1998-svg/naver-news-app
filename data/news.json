@@ -1,79 +1,79 @@
 {
-  "updated_at": "2027-01-01T11:23:24.434044+09:00",
+  "updated_at": "2027-01-01T19:38:37.218994+09:00",
   "interval_hours": 1.0,
   "categories": [
     {
       "keyword": "축구",
       "items": [
         {
-          "title": "테슬라, 옵티머스 3세대 공개...축구하고 소파 나르고, 볼트도 조인다",
-          "description": "영상에서는 연한 금색의 성인 남성 체구 옵티머스 2대가 몸싸움·드리블·수비·슛까지 1대1 축구를 벌인다. 또 무거운 소파를 운반하고, 선반 위 레몬과 음료 등을 집어 바구니에 담는다. 또 볼트를...",
-          "link": "https://www.chosun.com/economy/tech_it/2027/01/01/WJG5QQCS4BHSLPM7VEPBA6NDRM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-          "naver_link": "https://n.news.naver.com/mnews/article/023/0004018733?sid=105",
-          "pub_date": "Fri, 01 Jan 2027 11:21:00 +0900"
+          "title": "레인저스 김민수, 던디전 시즌 첫 멀티골로 3-0 완승 견인… 4경기 연속...",
+          "description": "스코틀랜드 프로축구 레인저스에서 활약 중인 김민수가 시즌 첫 멀티골을 터뜨리며 공식전 4경기 연속 득점... 축구 통계 전문 매체 소파스코어는 시즌 첫 멀티골과 4경기 연속 득점을 기록한 김민수에게 양 팀 선수...",
+          "link": "https://www.ftimes.kr/news/articleView.html?idxno=42029",
+          "naver_link": "https://www.ftimes.kr/news/articleView.html?idxno=42029",
+          "pub_date": "Fri, 01 Jan 2027 19:36:00 +0900"
         },
         {
-          "title": "K리그1 대전, 광주 미드필더 문민서 영입",
-          "description": "▲ 대전 유니폼을 입은 문민서 미드필더 문민서(22)가 프로축구 K리그1에 가까스로 잔류한 광주FC를 떠나... 고등축구대회와 대한축구협회장배 고교축구대회 우승을 이끌었습니다. 2023년 단국대에 진학해 제59회...",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919472&plink=ORI&cooper=NAVER",
-          "naver_link": "https://m.sports.naver.com/general/article/055/0001414661",
-          "pub_date": "Fri, 01 Jan 2027 11:19:00 +0900"
+          "title": "[오피셜] 용인FC, 2027시즌 신규 코칭스태프 선임...이관우-양상민 코치...",
+          "description": "재단법인 용인시시민프로축구단(이하 용인FC)이 2027시즌을 앞두고 신규 코칭스태프 및 지원스태프를... 2026년에는 한국프로축구연맹 기술연구그룹(TSG) 위원으로 활동하며 K리그에 대한 이해와 전술적 전문성을 더했다....",
+          "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103162",
+          "naver_link": "https://m.sports.naver.com/kfootball/article/411/0000092231",
+          "pub_date": "Fri, 01 Jan 2027 19:33:00 +0900"
         },
         {
-          "title": "프리미어12·아시안컵·슈퍼매치... 2027년 스포츠 관전포인트",
-          "description": "국제축구연맹(FIFA) 남자 월드컵, 아시안게임까지 굵직한 이벤트들이 잇따라 열린 2026년이 저물었다. 올해는 한국 야구 국가대표팀의 2028 LA 올림픽 출전권 경쟁을 비롯해 남녀 축구와 농구 국제대회가 기다리고 있다....",
-          "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501569",
-          "naver_link": "https://www.newsq.co.kr/news/articleView.html?idxno=501569",
-          "pub_date": "Fri, 01 Jan 2027 11:18:00 +0900"
+          "title": "[오피셜] “기쁘고 설렌다, 팬들에게 사랑받는 선수 되고파”…강원, 크...",
+          "description": "프로축구 강원FC가 크로아티아 중앙수비수 마트코를 영입했다고 1일 밝혔다. 2003년생 마트코는 195cm의 강력한 신체 조건을 갖춘 중앙수비수다. 높이를 앞세운 공중볼 수비와 정확한 패스를 활용한 후방 공격 전개가...",
+          "link": "https://www.goal.com/kr/뉴스/a/bltc3c8f07a50b2efcd",
+          "naver_link": "https://m.sports.naver.com/kfootball/article/216/0000144738",
+          "pub_date": "Fri, 01 Jan 2027 19:33:00 +0900"
         },
         {
-          "title": "[공식발표] '국가대표 미드필더' 박태준, 수원삼성 전격 합류! \"명문 구...",
-          "description": "박태준은 2025년 광주가 시도민구단 역사상 첫 아시아축구연맹(AFC) 챔피언스리그 엘리트(ACLE) 8강 진출에... 차기 시즌을 앞두고 박태준까지 전력에 가세하면서 육각형 능력치와 높은 축구 지능을 지닌 미드필더 자원을...",
-          "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218394",
-          "naver_link": "https://m.sports.naver.com/kfootball/article/436/0000116233",
-          "pub_date": "Fri, 01 Jan 2027 11:10:00 +0900"
+          "title": "[오피셜] '이럴 수가' 레알 마드리드 우승 경쟁 초비상!…주전 골키퍼 ...",
+          "description": "쿠르투아는 레알 마드리드에서 스페인 라리가 우승 3회, 코파 델 레이 우승 1회, 수페르코파 데 에스파냐 우승 3회, 유럽축구연맹(UEFA) 챔피언스리그(UCL) 우승 2회, UEFA 슈퍼컵 우승 2회, 국제축구연맹(FIFA)...",
+          "link": "https://www.mydaily.co.kr/page/view/2027010110280338524",
+          "naver_link": "https://m.sports.naver.com/wfootball/article/117/0004137772",
+          "pub_date": "Fri, 01 Jan 2027 19:31:00 +0900"
         },
         {
-          "title": "테슬라, '자율 작동' 옵티머스 3세대 공개‥원격조종 없이 축구",
-          "description": "2대가 축구하는 영상을 공개하면서 \"여러분이 보는 모든 것은 원격 조종이 없는 자율 작동으로 오로지 로봇의 카메라와 인공지능에 기반해 움직인다\"고 강조했습니다. 영상 속에서는 옵티머스 두 대가 축구공을 드리블하고...",
-          "link": "https://imnews.imbc.com/news/2027/world/article/10004650_36925.html",
-          "naver_link": "https://n.news.naver.com/mnews/article/214/0001545750?sid=104",
-          "pub_date": "Fri, 01 Jan 2027 11:09:00 +0900"
+          "title": "충남아산FC, 시민들과 새해 첫 일출 맞이...변성환 감독 \"자부심 느낄 수...",
+          "description": "충남아산프로축구단(충남아산FC)은 1일 아산문화공원 잔디광장에서 열린 신년 해맞이 행사에 참여해 아산시민들과 새해 첫 일출을 보며 2027시즌 선전을 기원했다. 이날 행사에는 구단주인 오세현 아산시장과 시민들이...",
+          "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553831863",
+          "naver_link": "https://m.sports.naver.com/kfootball/article/139/0002258091",
+          "pub_date": "Fri, 01 Jan 2027 19:21:00 +0900"
         },
         {
-          "title": "대전하나시티즌, K리그 영플 후보 문민서 영입",
-          "description": "프로축구 K리그1 대전하나시티즌이 광주FC의 젊은 미드필더 문민서(22)를 품으며 중원을 강화했다.... 광주FC 유스 출신인 그는 구단 18세 이하(U-18) 팀인 금호고 재학 시절 주장 완장을 차고 2022년 백운기 고등축구대회...",
-          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315935",
-          "naver_link": "https://www.topstarnews.net/news/articleView.html?idxno=16315935",
-          "pub_date": "Fri, 01 Jan 2027 11:08:00 +0900"
+          "title": "'송민규♥' 곽민선, 만삭 화보 \"D-100, 아름다운 봄날 기다리며\"[셀럽톡...",
+          "description": "앞서 남편인 축구선수 송민규는 지난해 11월 유튜브 채널 '슛포러브'에 출연해 곽민선의 임신 소식을 알렸다. 당시 두 사람은 오는 4월 아들을 품에 안을 예정이라고 밝혔다 한편 곽민선은 2016년 아나운서로 데뷔해...",
+          "link": "http://www.celuvmedia.com/article.php?aid=1798798343533657005",
+          "naver_link": "http://www.celuvmedia.com/article.php?aid=1798798343533657005",
+          "pub_date": "Fri, 01 Jan 2027 19:14:00 +0900"
         },
         {
-          "title": "배성재 베스트 진행자상 수상, SBS 연예대상서 '골때녀' 새 시즌 언급",
-          "description": "사진= 배성재 소속사  축구 예능 프로그램 '골 때리는 그녀들'에서 활약한 배성재가 연말 시상식에서 진행자로서의 성과를 인정받았다. 배성재는 지난해 12월30일 서울 마포구 상암동 SBS 프리즘타워에서 개최된 '2026 SBS...",
-          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640204",
-          "naver_link": "https://www.cbci.co.kr/news/articleView.html?idxno=640204",
-          "pub_date": "Fri, 01 Jan 2027 11:06:00 +0900"
+          "title": "‘130억’ 거절했던 기성용, 다시 FA 됐다…은퇴냐 연장이냐",
+          "description": "전 축구 국가대표팀 주장 기성용(37)은 과거 거액의 중국행 제안을 거절했던 비하인드를 공개했다.... 그는 지금의 사우디아라비아처럼 당시 중국 축구계가 막대한 자금을 쏟아붓던 때였다고 설명했다. 어느 날...",
+          "link": "https://www.mk.co.kr/article/12247875",
+          "naver_link": "https://m.entertain.naver.com/article/410/0001152105",
+          "pub_date": "Fri, 01 Jan 2027 19:12:00 +0900"
         },
         {
-          "title": "\"무너진 신뢰가 하루아침에 회복되진 않겠지만\"… 이용수 협회장 대행의...",
-          "description": "이창현 기자 대한축구협회장 자리가 여전히 공석인 가운데, 이용수 대한축구협회장 직무대행이 새해를 맞아 신뢰 회복에 힘쓰겠다고 다짐했다. 대한축구협회는 보도자료를 통해 이 대행의 2027년 신년사를 공개했다. 이...",
-          "link": "https://www.besteleven.com/news/articleView.html?idxno=315394",
-          "naver_link": "https://m.sports.naver.com/kfootball/article/343/0000150256",
-          "pub_date": "Fri, 01 Jan 2027 11:02:00 +0900"
+          "title": "[오피셜]전남 드래곤즈, '브라질 듀오' 멜로·빅토르 동시 영입…공격진...",
+          "description": "빅토르는 \"전남드래곤즈에 입단한 것은 단언컨대 축구 인생에서 가장 기쁜 순간 중 하나다. 지난 4년간... 즐거운 축구를 보여드리고, 팀이 K리그1로 승격할 수 있도록 최고의 노력을 다하겠다\"고 말했다. 호샤 감독의...",
+          "link": "https://www.sportschosun.com/football/2027-01-01/202701010100004450000185",
+          "naver_link": "https://m.sports.naver.com/kfootball/article/076/0004480229",
+          "pub_date": "Fri, 01 Jan 2027 19:10:00 +0900"
         },
         {
-          "title": "“시에서 내린 결정” 광주FC 감독 경질 논란 확산",
-          "description": "프로축구 광주FC의 사령탑 경질을 둘러싼 논란이 커지고 있다. 당사자인 이정규 감독이 입을 연 데 이어 구단 사외이사들까지 해임 결정 과정에 의문을 제기했다. 이 감독은 지난달 31일 구단 홈페이지에 입장문을 올려...",
-          "link": "https://www.dailian.co.kr/news/view/1734741/?sc=Naver",
-          "naver_link": "https://m.sports.naver.com/kfootball/article/119/0003173147",
-          "pub_date": "Fri, 01 Jan 2027 11:02:00 +0900"
+          "title": "'네이마르 동료 비극적 사망' 산투스 골키퍼 디오게네스, 보트 사고로 숨...",
+          "description": "브라질 축구스타 네이마르(35)의 동료가 보트 사고로 세상을 떠났다. 생후 11개월 된 아들과 어머니, 아이의... 축구장에서 동료들과 함께했던 젊은 골키퍼의 삶은 가족과 함께한 여행에서 갑작스럽게 멈췄다. 산투스와...",
+          "link": "http://www.osen.co.kr/article/G1112931151",
+          "naver_link": "https://m.sports.naver.com/wfootball/article/109/0005661065",
+          "pub_date": "Fri, 01 Jan 2027 19:10:00 +0900"
         },
         {
-          "title": "1000만 관중 시대, ‘날씨 변수’ 지운다…부산·인천 돔구장 건립으로...",
-          "description": "재건축을 앞둔 서울 잠실돔구장(3만 석)과 함께 전국적인 ‘양대 돔 시대’가 열리면 프로야구는 물론 축구·농구·배구 등 다양한 종목의 대형 이벤트가 계절과 날씨에 구애받지 않고 펼쳐질 수 있다. KTX 부산역과...",
-          "link": "https://www.sedaily.com/article/20133204?ref=naver",
-          "naver_link": "https://m.sports.naver.com/general/article/011/0004698670",
-          "pub_date": "Fri, 01 Jan 2027 11:01:00 +0900"
+          "title": "'지단 박치기 사건' 당시 마테라치 발언, AI가 파묘했다",
+          "description": "사진=연합뉴스 세계 축구사에 길이 남을 충격적인 사건인 2006 독일 월드컵 결승전 지네딘 지단의 '박치기... 1998년 프랑스 월드컵 우승을 이끌고 발롱도르까지 수상한 세계적인 축구 스타의 충격적인 퇴장에 당시 전 세계...",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201943",
+          "naver_link": "https://www.ggilbo.com/news/articleView.html?idxno=1201943",
+          "pub_date": "Fri, 01 Jan 2027 19:10:00 +0900"
         }
       ]
     }
